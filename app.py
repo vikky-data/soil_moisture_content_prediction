@@ -29,15 +29,5 @@ def inform(data:User,db:Session=Depends(get_db)):
     save_prediction(data=data,db=db,new_value=new_value)
     
     return {"Prediction": new_value}
-    """
-    features = [[data.soil_texture,data.dry_density,data.specific_gravity,data.liquid_limit,
-                 data.plastic_limit,data.maximum_dry_density,data.optimum_moisture_content,
-                 data.compaction_method]]
-    df = pd.DataFrame(features)
 
-    prediction = model.predict(df)
-
-    return {"predictions":prediction}
-    """
-    
     
