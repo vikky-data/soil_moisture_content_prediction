@@ -5,4 +5,4 @@ engine = create_engine("sqlite:///./geotech.db",connect_args={"check_same_thread
 
 sessionlocal = sessionmaker(autoflush=False,autocommit=False,bind=engine)
 
-session = sessionlocal()
+session = sessionlocal() 
