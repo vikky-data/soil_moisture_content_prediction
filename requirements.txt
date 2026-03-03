@@ -5,3 +5,4 @@ pandas==3.0.1
 pydantic==2.12.5
 scikit_learn==1.8.0
 SQLAlchemy==2.0.48
+uvicorn==0.40.0
