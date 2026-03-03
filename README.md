@@ -1,0 +1,1 @@
+This project predicts the moisture content of soil in the laboratory. It uses soil properties like texture, dry density, specific gravity, liquid limit, plastic limit, maximum dry density, optimum moisture content, and compaction method to make accurate predictions. The goal is to make soil testing faster and easier.
